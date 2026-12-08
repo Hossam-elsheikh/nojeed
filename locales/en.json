@@ -305,9 +305,9 @@
             },
             "tabibi": {
                 "name": "Tabibi",
-                "tag": "Clinic platform",
-                "meta": "Web · Mobile · Arabic-first",
-                "description": "One system for a clinic’s whole day: booking, the live queue, the consultation and prescription, billing, and closing the drawer — with a portal for every role and one for the patient."
+                "tag": "Clinic system",
+                "meta": "Web · Android · Its own server",
+                "description": "One system for a clinic’s whole day: booking, the live queue, the consultation and prescription, billing, and closing the drawer — on a server of the clinic’s own, with an account where the patient books and follows their turn."
             }
         },
         "ctaTitle": "Have a product of your own in mind?",
@@ -611,38 +611,41 @@
         "tabibi": {
             "eyebrow": "Product · Clinic operations",
             "title": "The whole clinic in one place — from the booking to closing the day.",
-            "subtitle": "Tabibi is an Arabic-first platform for outpatient clinics. Reception, the doctor, the nurse, the owner and the patient each open their own portal onto the same day, and the queue moves for all of them at the same moment.",
-            "heroAlt": "The Tabibi demo’s front door: choose a role at a fictional clinic and step in.",
+            "subtitle": "Tabibi is an Arabic-first system for running an outpatient clinic, on a server of the clinic’s own. Reception, the doctor, the nurse, the owner and the patient each sign in with their phone number to the screens that are theirs, and the queue moves for all of them at the same moment.",
+            "heroAlt": "The Tabibi demo’s front door: choose who you are at a fictional clinic and step in.",
             "chips": {
-                "portals": "Five portals, one account",
+                "ownServer": "A server of its own",
                 "liveQueue": "Live queue",
                 "arabicFirst": "Arabic-first, right-to-left"
             },
             "demoLink": "Try the live demo",
-            "demoNote": "The demo is a fictional clinic that runs entirely in your browser — nothing you type leaves your device. Tabibi is in active development and not yet generally available.",
+            "demoNote": "The demo is a fictional clinic that runs entirely in your browser: choose who you are and step into its day. Nothing you do leaves your device, and the clinic starts over every day.",
+            "videoEyebrow": "Full product walkthrough",
+            "videoTitle": "A whole clinic day, in seven minutes",
+            "videoDescription": "From the booking to closing the day: reception and the queue, the waiting-room screen, the nurse, the doctor and the prescription, billing and the cash drawer, the owner’s board and the patient’s account — all from the running system. Narrated in Egyptian Arabic.",
             "rolesEyebrow": "Who it is for",
             "rolesTitle": "Five roles, each seeing only what is theirs",
-            "rolesIntro": "One sign-in. The portals a person gets follow from their job at the clinic, and a doctor who is also a patient somewhere keeps both.",
+            "rolesIntro": "Everyone at the clinic signs in with their own phone number and password, and the screens they get follow from their role. An owner who also sees patients gets both.",
             "roles": {
                 "reception": {
                     "title": "Reception",
-                    "description": "Register a patient, book, check in, move the queue, take the payment and print the receipt."
+                    "description": "Register a patient, book, check them in so they get their turn, take the payment, print the receipt and close the day."
                 },
                 "doctor": {
                     "title": "Doctor",
-                    "description": "The patient in the room, their history and allergies beside the note, the prescription written and printed."
+                    "description": "The patient in the room, their vitals and allergies beside the note, the prescription written and printed."
                 },
                 "nurse": {
                     "title": "Nurse",
-                    "description": "Vitals and allergies recorded before the patient walks in, so the doctor starts with them."
+                    "description": "Blood pressure, pulse, temperature, sugar and weight recorded before the patient walks in, so the doctor starts with them."
                 },
                 "management": {
                     "title": "Management",
-                    "description": "The branch’s pulse, schedules, services, the team, the booking link and the waiting screen."
+                    "description": "Today’s board, reports, schedules, services and prices, the team and the settings."
                 },
                 "patient": {
                     "title": "Patient",
-                    "description": "Their place in the queue as it moves, upcoming bookings, prescriptions and receipts — for them and their family."
+                    "description": "Their bookings, their turn as it moves, prescriptions, results and receipts — for them and their whole family."
                 }
             },
             "screensEyebrow": "Inside the product",
@@ -651,33 +654,33 @@
                 "reception": {
                     "label": "Reception",
                     "title": "The desk, on one screen",
-                    "description": "Who is inside, who is next and how long the wait is expected to be — next to patient search, today’s bookings and the corrections patients sent from their phones. Registering a new patient and closing the day are each one key away.",
-                    "alt": "Tabibi’s reception desk: the live queue beside patient search and bookings."
+                    "description": "Each doctor in a column of their own: who is inside, who is waiting with their turn, and who is still to come at their time. Checking a patient in gives them their turn, calling the next is one button, and every patient has a bill button beside them. On the same screen are the bookings that came in online and tomorrow’s WhatsApp reminders, one tap each.",
+                    "alt": "Tabibi’s reception screen: each doctor’s queue and the patients still to arrive."
                 },
                 "doctor": {
                     "label": "Doctor",
                     "title": "The consultation, with the chart beside it",
-                    "description": "The note on one side and what matters about this patient on the other: allergies first, then the last visit and recent diagnoses. Calling the next patient is one button, and the waiting room sees it at once.",
-                    "alt": "Tabibi’s consultation screen: the note, the patient’s allergies and the queue."
+                    "description": "The patient in the room, with their age and the vitals the nurse recorded; high blood pressure stands out, and allergies come first. The note saves as it is written, and the prescription suggests the medicines this clinic has prescribed before and warns of a recorded allergy.",
+                    "alt": "Tabibi’s doctor screen: the patient in the room with their vitals, and the queue beside it."
                 },
                 "management": {
                     "label": "Management",
-                    "title": "The branch’s pulse",
-                    "description": "Waiting now, seen today, collected and billed, the no-show rate, and where bookings come from — each figure opening the section behind it.",
-                    "alt": "Tabibi’s management screen: today’s figures and booking sources."
+                    "title": "Today’s board",
+                    "description": "How many are waiting, inside, done and missed, and what the clinic has collected today. Below them, what is waiting for you: booking requests, discounts that need approval, results to review, the cash drawer and the last backup.",
+                    "alt": "The owner’s board in Tabibi: today’s figures and what is waiting for them."
                 },
                 "display": {
                     "title": "The waiting-room screen",
-                    "description": "A television that shows the number being called for each doctor and who should get ready — numbers only, never a name.",
-                    "alt": "Tabibi’s waiting-room screen showing the numbers being called."
+                    "description": "Any television with a browser becomes the waiting-room screen: the turn being called for each doctor and who is next — numbers only, never a name, with a chime on every call.",
+                    "alt": "Tabibi’s waiting-room screen showing each doctor’s turn."
                 },
                 "booking": {
                     "alt": "A clinic’s public booking page on a phone."
                 },
                 "patient": {
                     "title": "The patient’s side",
-                    "description": "A booking link the clinic can share or print as a code, and a portal where the patient follows their turn without calling the desk.",
-                    "alt": "The patient portal on a phone, showing their place in the queue."
+                    "description": "A booking page in the clinic’s name to put on Facebook or WhatsApp, where patients book without an account. A patient with an account at the clinic follows their bookings, their turn and their prescriptions without calling the desk.",
+                    "alt": "The patient’s account on a phone, showing their bookings."
                 }
             },
             "dayEyebrow": "A day at the clinic",
@@ -685,7 +688,7 @@
             "day": {
                 "book": {
                     "title": "Book",
-                    "description": "By phone at the desk, from the clinic’s link, or by walking in."
+                    "description": "By phone at the desk, from the online booking page, or by walking in."
                 },
                 "arrive": {
                     "title": "Arrive",
@@ -697,11 +700,11 @@
                 },
                 "pay": {
                     "title": "Pay",
-                    "description": "The bill follows the visit; the receipt is printed or sent to the patient’s portal."
+                    "description": "The invoice is priced from the service on its own, and a follow-up within its window is free on its own. Cash, card, wallet or InstaPay, and the receipt prints."
                 },
                 "close": {
                     "title": "Close the day",
-                    "description": "The drawer is counted against what the system expects, and the difference is explained before anyone goes home."
+                    "description": "The drawer is counted against what the system expects, and any difference is explained and reaches the owner."
                 }
             },
             "foundationsEyebrow": "Underneath",
@@ -711,13 +714,13 @@
                     "title": "Live everywhere",
                     "description": "One press of “next” updates reception, the doctor, the waiting screen and the patient’s phone together."
                 },
-                "arabic": {
-                    "title": "Arabic first",
-                    "description": "Written in the Egyptian Arabic a clinic actually speaks and right-to-left from the first screen, with an English interface as well."
+                "ownServer": {
+                    "title": "A server of its own",
+                    "description": "The clinic’s data sits on a server of its own, shared with no other clinic. A backup is taken automatically every night, and one can be downloaded at any time."
                 },
                 "permissions": {
                     "title": "Each role, its own view",
-                    "description": "The desk does not read the clinical note, and each clinic’s records stay that clinic’s."
+                    "description": "The desk does not read the clinical note, a large discount needs approval, and every action is recorded under the name of whoever took it."
                 },
                 "print": {
                     "title": "Paper when it is needed",

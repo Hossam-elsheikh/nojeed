@@ -5,7 +5,7 @@ import { Container } from '@/components/Container'
 import { Button } from '@/components/ui/Button'
 import { tabibi, tabibiRoles, tabibiDay, tabibiFoundations } from '@/lib/data/products'
 
-const chips = ['portals', 'liveQueue', 'arabicFirst'] as const
+const chips = ['ownServer', 'liveQueue', 'arabicFirst'] as const
 
 /** The workstation screens, each with the role that sits in front of it. */
 const desktopScreens = ['reception', 'doctor', 'management'] as const
@@ -66,6 +66,35 @@ export async function TabibiProduct({ children }: { children?: React.ReactNode }
                                 height={720}
                                 priority
                                 className="h-auto w-full"
+                            />
+                        </div>
+                    </div>
+                </Container>
+            </section>
+
+            {/* ---------------------------------------------------------------- Video */}
+            <section className="border-b border-navy/8 bg-background-alt py-16 md:py-20">
+                <Container>
+                    <div className="mx-auto max-w-[760px] text-center">
+                        <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-teal">
+                            <span className="size-1.5 rounded-full bg-accent" />
+                            {t('videoEyebrow')}
+                        </div>
+                        <h2 className="mt-3.5 font-serif text-[clamp(30px,3.8vw,46px)] font-medium leading-[1.05] text-navy">
+                            {t('videoTitle')}
+                        </h2>
+                        <p className="mt-4 text-muted">{t('videoDescription')}</p>
+                    </div>
+                    <div className="mx-auto mt-8 max-w-[1120px] overflow-hidden rounded-[24px] border border-navy/10 bg-black shadow-[0_24px_70px_rgba(22,36,63,0.2)]">
+                        <div className="relative aspect-video">
+                            <iframe
+                                className="absolute inset-0 size-full"
+                                src={tabibi.videoEmbed}
+                                title={t('videoTitle')}
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerPolicy="strict-origin-when-cross-origin"
+                                allowFullScreen
+                                loading="lazy"
                             />
                         </div>
                     </div>

@@ -23,6 +23,7 @@ import {
     Radio,
     ShieldCheck,
     Printer,
+    Server,
 } from 'lucide-react'
 
 export const products = [
@@ -56,8 +57,11 @@ export const products = [
     {
         key: 'tabibi',
         slug: 'tabibi',
-        thumbnail: '/images/products/tabibi/thumbnail.png',
-        /** Served by this site from `public/demos/tabibi` — see `next.config.ts`. */
+        thumbnail: '/images/products/tabibi/clinic/thumbnail.png',
+        /**
+         * Served by this site from `public/demos/tabibi` — see `next.config.ts`. It is the
+         * tabibi-clinic web app built with `pnpm --filter @tc/web build:demo` (web/dist-demo).
+         */
         siteHref: '/demos/tabibi',
     },
 ] as const
@@ -156,10 +160,13 @@ export const productFeatures = [
 
 export const tabibi = {
     ...products[4],
-    screen: (file: string) => `/images/products/tabibi/${file}.png`,
+    /* A folder of their own: the optimiser caches an image for 30 days by its URL. */
+    screen: (file: string) => `/images/products/tabibi/clinic/${file}.png`,
+    /** The walkthrough on the Nojeed Academy channel: «طبيبي - نظام إدارة العيادات المتكامل». */
+    videoEmbed: 'https://www.youtube.com/embed/DEg6_9kWVm8',
 } as const
 
-/** The five portals, in the order a patient's visit meets them. */
+/** The five roles, in the order a patient's visit meets them. */
 export const tabibiRoles = [
     { key: 'reception', icon: ClipboardList },
     { key: 'doctor', icon: Stethoscope },
@@ -173,7 +180,7 @@ export const tabibiDay = ['book', 'arrive', 'consult', 'pay', 'close'] as const
 
 export const tabibiFoundations = [
     { key: 'live', icon: Radio },
-    { key: 'arabic', icon: Languages },
+    { key: 'ownServer', icon: Server },
     { key: 'permissions', icon: ShieldCheck },
     { key: 'print', icon: Printer },
 ] as const
